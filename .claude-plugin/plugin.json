@@ -1,0 +1,9 @@
+{
+  "name": "review-yojeong",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "오늘의 질문·오류 수정·직접 단 주석을 모아 REVIEW.md에 복습 노트로 정리해 주는 스킬",
+  "author": {
+    "name": "Hyo-gyeong"
+  }
+}
