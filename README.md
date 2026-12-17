@@ -10,6 +10,25 @@
 
 ## 설치
 
+설치 방법은 두 가지입니다. 하나만 고르세요.
+
+### 방법 1. Claude Code 플러그인 마켓플레이스
+
+Claude Code 안에서 입력합니다.
+
+```
+/plugin marketplace add Hyo-gyeong/review-yojeong
+/plugin install review-yojeong@review-yojeong-marketplace
+```
+
+Claude Code 2.1.275 이상이면 한 줄로도 됩니다.
+
+```
+/plugin install review-yojeong --marketplace Hyo-gyeong/review-yojeong
+```
+
+### 방법 2. npx skills
+
 ```bash
 npx skills add Hyo-gyeong/review-yojeong
 ```
@@ -144,3 +163,7 @@ npx skills remove review-yojeong   # 삭제
 - git 저장소가 아니면 주석 수집은 건너뜁니다.
 - 로그 파일 경로를 모르면 물어봅니다.
 - 읽기 권한이 없으면 사용자가 로그를 붙여넣어야 합니다.
+
+## 라이선스
+
+[MIT](LICENSE) © 2026 Hyo-gyeong
