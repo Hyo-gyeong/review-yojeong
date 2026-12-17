@@ -1,0 +1,14 @@
+{
+  "name": "review-yojeong-marketplace",
+  "description": "Marketplace for the review-yojeong skill",
+  "owner": {
+    "name": "Hyo-gyeong"
+  },
+  "plugins": [
+    {
+      "name": "review-yojeong",
+      "source": "./",
+      "description": "오늘의 질문·오류 수정·직접 단 주석을 모아 REVIEW.md에 복습 노트로 정리해 주는 스킬"
+    }
+  ]
+}
