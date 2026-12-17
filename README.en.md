@@ -12,6 +12,25 @@ When you study or code, you often solve a problem and then get stuck on the same
 
 ## Install
 
+There are two ways. Pick one.
+
+### Option 1. Claude Code plugin marketplace
+
+Type this inside Claude Code.
+
+```
+/plugin marketplace add Hyo-gyeong/review-yojeong
+/plugin install review-yojeong@review-yojeong-marketplace
+```
+
+On Claude Code 2.1.275 or later, one line also works.
+
+```
+/plugin install review-yojeong --marketplace Hyo-gyeong/review-yojeong
+```
+
+### Option 2. npx skills
+
 ```bash
 npx skills add Hyo-gyeong/review-yojeong
 ```
@@ -149,3 +168,7 @@ npx skills remove review-yojeong     # remove
 - Outside a git repository, comment collection is skipped.
 - If it does not know the log path, it asks.
 - Without read permission, you need to paste the logs.
+
+## License
+
+[MIT](LICENSE) © 2026 Hyo-gyeong
